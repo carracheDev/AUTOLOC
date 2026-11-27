@@ -1,0 +1,6 @@
+{
+  "name": "AUTOLOC — Drive Your Freedom | Location de véhicules au Bénin",
+  "description": "Plateforme de réservation de véhicules haut de gamme au Bénin et en Afrique de l'Ouest. Berlines, SUV et 4x4 avec tarification transparente en FCFA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
